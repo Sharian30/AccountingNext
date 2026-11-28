@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">Accounting Next Logo</title>
+  <rect width="800" height="500" fill="#05071f"/>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0870cc"/><stop offset="1" stop-color="#0c4cbd"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16a8ff"/><stop offset="1" stop-color="#0780df"/></linearGradient>
+  </defs>
+  <path d="M85 390L240 108c28-51 91-44 112 8l74 126-73 72-48-76-119 152z" fill="url(#blue)"/>
+  <path d="M273 390L405 240l72 150z" fill="#0763c4" opacity=".9"/>
+  <path d="M461 390l105-104 132 104z" fill="url(#blue)"/>
+  <path d="M555 390V136c0-15 12-27 27-27l128-70-49 351z" fill="url(#cyan)"/>
+  <path d="M85 390L710 39" fill="none" stroke="#38bdf8" stroke-width="34" stroke-linejoin="round"/>
+  <rect x="285" y="315" width="54" height="75" fill="#0873d6"/>
+  <rect x="365" y="250" width="60" height="140" fill="url(#cyan)"/>
+  <rect x="445" y="288" width="54" height="102" fill="#0873d6"/>
+</svg>
